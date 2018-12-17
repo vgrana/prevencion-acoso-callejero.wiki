@@ -12,7 +12,7 @@ Si el número el cual estimamos es muy alto quiere decir que esa issue se podrí
 ### User Story:
 User story, es el problema a resolver que nos cuenta el usuario ó quién haga la petición del programa.  Ese "problema" lo debemos llevar a código para solucionar el mismo. Esa user story a la hora de programar se puede transformar en varias issues que completaran la resolución a dicho problema.
 
-
+### Herramientas utilizadas:
 Para una mejor organización de nuestro trabajo utilizamos una herramienta llamada **waffle**, la que nos permite vincular nuestro proyecto con **gitHub**; cuando creamos una issue en **waffle** se crea automáticamente en **github**; lo mismo sucede si la creamos en **gitHub** automáticamente se actualiza en **waffle**.
 Esta herramienta lo que nos permite es la organización de nuestro trabajo. En la misma creamos nuestras issue, asignamos una estimación, creamos nuestro backlog, asignamos a el/los encargado/s de realizar dicha tarea. Detallamos los requerimientos necesarios que serán tenidos en cuenta a la hora de la realización de la tarea para que cumpla su función.
 También podemos visualizar tanto las tareas terminadas como las que se encuentran pendientes de realización.
